@@ -1,0 +1,60 @@
+body{
+
+font-family:Segoe UI;
+background:linear-gradient(135deg,#667eea,#764ba2);
+margin:0;
+text-align:center;
+color:white;
+
+}
+
+.title{
+
+padding:20px;
+font-size:32px;
+
+}
+
+.selector{
+
+margin:20px;
+
+}
+
+select{
+
+padding:10px;
+font-size:16px;
+border-radius:8px;
+border:none;
+
+}
+
+.card{
+
+width:80%;
+margin:25px auto;
+background:white;
+border-radius:12px;
+padding:20px;
+box-shadow:0 6px 20px rgba(0,0,0,0.3);
+
+}
+
+canvas{
+
+height:300px !important;
+
+}
+
+.infoBox{
+
+width:70%;
+margin:30px auto;
+background:white;
+color:black;
+border-radius:12px;
+padding:20px;
+box-shadow:0 6px 20px rgba(0,0,0,0.3);
+
+}
